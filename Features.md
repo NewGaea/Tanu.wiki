@@ -5,6 +5,7 @@
 
 ## Subscriptions
 
+* Subscribe to a Story
 * Subscribe to a Series
 * Subscribe to an Author
 
